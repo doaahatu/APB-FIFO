@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1767120524.344335851, "rt":12.49, "ut":12.05, "st":0.42}}
+{"vcselab":{"timestamp_begin":1767120536.921040067, "rt":0.43, "ut":0.33, "st":0.11}}
+{"link":{"timestamp_begin":1767120537.417969785, "rt":1.06, "ut":0.81, "st":0.29}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1767120523.640397738}
+{"VCS_COMP_START_TIME": 1767120523.640397738}
+{"VCS_COMP_END_TIME": 1767120538.606932904}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -ntb_opts uvm -debug_access+all +define+UVM_NO_DPI +incdir+../rtl +incdir+../dut_rm +incdir+../tb +incdir+../tb/env +incdir+../tb/env/agent +incdir+../tb/interface +incdir+../tb/packages +incdir+../tb/sequences +incdir+../tb/tests ../rtl/design.sv ../tb/interface/apb_if.sv ../dut_rm/fifo_ref_model.sv ../tb/packages/apb_pkg.sv ../tb/top_tb.sv -o simv"}
+{"vcs1": {"peak_mem": 401220}}
+{"stitch_vcselab": {"peak_mem": 226664}}
